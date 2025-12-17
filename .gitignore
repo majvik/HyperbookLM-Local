@@ -18,8 +18,11 @@
 
 # misc
 .DS_Store
+**/.DS_Store
 *.pem
 *.pdf
+Thumbs.db
+desktop.ini
 
 # debug
 npm-debug.log*
